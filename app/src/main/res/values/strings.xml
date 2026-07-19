@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Dilruba Yasmin Eitty</string>
+    <string name="title_home">Home</string>
+    <string name="title_users">Users</string>
+    <string name="error_generic">An error occurred</string>
+    <string name="error_no_internet">No internet connection. Please check your network.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="label_description">Description</string>
+    <string name="label_contact_info">Contact Information</string>
+    <string name="label_company">Company</string>
+    <string name="profile_icon">Profile icon</string>
+    <string name="product_image">Product image</string>
+    <string name="rating">Rating</string>
+    <string name="error">Error</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="add_to_cart">Add to cart</string>
+    <string name="price_format">$%1$.2f</string>
+    <string name="username_format">\@%1$s</string>
+    <string name="rating_format">Rating: %1$.1f (%2$d reviews)</string>
+    <string name="rating_short_format">%1$.1f (%2$d)</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
